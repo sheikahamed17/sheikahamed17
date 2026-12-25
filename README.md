@@ -1,8 +1,8 @@
 # Hi — I'm Sheik 👋
 
-**AI Engineer in Chennai** · I build multi-agent systems and things that talk back to you.
+**AI Engineer @ TCS** · I build multi-agent systems and things that talk back to you.
 
-Mostly Python and TypeScript, occasionally Dart when a Flutter app needs building.
+Mostly Python and TypeScript, occasionally Dart when a Flutter app needs building. Based in Chennai 🇮🇳
 
 ---
 
